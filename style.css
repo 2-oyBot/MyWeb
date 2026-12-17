@@ -1,0 +1,123 @@
+@font-face {
+    font-family: "ZdravayaMisl";
+    src: url(./fonts/ofont.ru_Zdravaya\ misl.ttf) format('truetype');
+}
+*{
+    margin: 0px;
+}
+div{border: 1px solid}
+
+/* PANEL */
+.verh{width: 100%; height: 200px; background-color: rgb(110, 0, 0); position: fixed; left: 0; top: 0; 
+    display: flex; justify-content: space-around; align-items: center; z-index: 10000;}
+    .verh div{border: 0px;}
+    
+.logo{width: 15%; height: 50%; display: flex; align-items: center; margin-right: 100px;}
+    .logo img{width: 400%; height: 160%;}
+.roll{width: 13%; height: 50%; font-size: 70px; font-family: "ZdravayaMisl"; 
+    color:rgb(255, 135, 135) ; margin-right: 30px; display: flex; justify-content: flex-end; align-items: center;}
+.perehodi{width: 70%; height: 50%; display: flex; justify-content: space-evenly; align-items: center; border: 0px;}
+    .perehodi a button{width: 220px; height: 60px; background-color: rgb(255, 135, 135); margin-left: 0;
+    font-size: 28px; font-family: "ZdravayaMisl"} 
+
+
+
+/* DESCRIPTION */
+main{background-image: url(./images/background1.png); background-size: cover; margin-top: 200px;
+     display: flex; flex-direction: column; align-items: center; background-attachment: fixed; background-position: center;}
+
+.dobro{width: 70%; height: 200px; font-size: 130px; display: flex; justify-content: center; align-items: center;
+    background-image: radial-gradient(ellipse, #ff0000 , #ffffff 70%); font-family: "ZdravayaMisl";
+    border-radius: 1000px; border: 0px;}
+
+.onas{width: 70%; height: 100px; font-size: 60px; display: flex; justify-content: center; align-items: center;
+    background-color: rgb(255, 135, 135); font-family: "ZdravayaMisl";}
+
+.opis{width: 70%; height: 600px; font-size: 32px; display: flex; justify-content: center; align-items: center; 
+    background-color: rgb(255, 255, 255); font-family: "ZdravayaMisl"; text-align: center; line-height: 1.6; word-spacing: 10px;}
+
+/* BLUDO DNYA */
+
+.bluden{width: 70%; height: 1000px; font-size: 32px; display: flex; justify-content: center; align-items: center;
+    background-color: rgb(255, 255, 255); font-family: "ZdravayaMisl"; text-align: center; flex-direction: column;}
+    .bluden1{width: 100%; height: 70%; font-size: 32px; display: flex; justify-content: center; align-items: center;
+        background-color: rgb(255, 255, 255); font-family: "ZdravayaMisl"; text-align: center;}
+        .strelka{width: 10%; height: 100%; font-size: 100px; display: flex; justify-content: center; align-items: center;
+            background-color: rgb(255, 255, 255); font-family: "ZdravayaMisl"; text-align: center;}
+        .sochnoimg{width: 80%; height: 100%; font-size: 32px; display: flex; justify-content: center; align-items: center;
+            background-color: rgb(255, 255, 255); font-family: "ZdravayaMisl"; text-align: center;}
+            .sochnoimg img{width: 100%; height: 100%;}
+    .bluden2{width: 100%; height: 30%; font-size: 26px; line-height: 1.6; display: flex; justify-content: center; align-items: center;
+            background-color: rgb(255, 255, 255); font-family: "ZdravayaMisl"; text-align: center;}
+
+/* OTZIVI */
+
+.otziv1{width: 70%; height: 400px; font-size: 22px; display: flex; align-items: center; color:rgb(255, 135, 135) ;
+    background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl";}
+    .a1{width: 65%; height: 100%; font-size: 32px; display: flex; flex-direction: column; justify-content: center; align-items: center;
+        background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+        .aa1{width: 100%; height: 30%; font-size: 40px; display: flex; justify-content: center; align-items: center;
+            background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+        .ab1{width: 100%; height: 70%; font-size: 22px; line-height: 1.6;  
+            display: flex; justify-content: space-around; align-items: center;
+            background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+    .b1{width: 35%; height: 100%; font-size: 32px; display: flex; justify-content: center; align-items: center;
+        background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+    .otziv1 img{width: 100%; height: 100%;}
+
+.otziv2{width: 70%; height: 400px; font-size: 32px; display: flex; align-items: center;
+    background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+    .a2{width: 35%; height: 100%; font-size: 32px; display: flex; flex-direction: column; justify-content: center; align-items: center;
+        background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+    .b2{width: 65%; height: 100%; font-size: 32px; display: flex; justify-content: center; flex-direction: column;
+        align-items: center; background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+        .ba2{width: 100%; height: 30%; font-size: 32px; display: flex; justify-content: center; align-items: center;
+            background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+        .bb2{width: 100%; height: 70%; font-size: 22px; line-height: 1.6;  display: flex; justify-content: center; align-items: center;
+            background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+    .otziv2 img{width: 100%; height: 100%;}
+
+.otziv3{width: 70%; height: 400px; font-size: 32px; display: flex; align-items: center;
+    background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+    .a3{width: 65%; height: 100%; font-size: 32px; display: flex; flex-direction: column; justify-content: center; align-items: center;
+        background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+        .aa3{width: 100%; height: 30%; font-size: 32px; display: flex; justify-content: center; align-items: center;
+            background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+        .ab3{width: 100%; height: 70%; font-size: 22px; line-height: 1.6; display: flex; justify-content: center; align-items: center;
+            background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+    .b3{width: 35%; height: 100%; font-size: 32px; display: flex; justify-content: center; align-items: center;
+        background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+    .otziv3 img{width: 100%; height: 100%;}
+
+.otziv4{width: 70%; height: 400px; font-size: 32px; display: flex; align-items: center;
+    background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+    .a4{width: 35%; height: 100%; font-size: 32px; display: flex; flex-direction: column; justify-content: center; align-items: center;
+        background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+    .b4{width: 65%; height: 100%; font-size: 32px; display: flex; justify-content: center; flex-direction: column;
+        align-items: center; background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+        .ba4{width: 100%; height: 30%; font-size: 32px; display: flex; justify-content: center; align-items: center;
+            background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+        .bb4{width: 100%; height: 70%; font-size: 22px; line-height: 1.6; display: flex; justify-content: center; align-items: center;
+            background-color: rgb(110, 0, 0); font-family: "ZdravayaMisl"; color:rgb(255, 135, 135) ;}
+    .otziv4 img{width: 100%; height: 100%;}
+
+/* Karta */    
+
+.karta{width: 70%; height: 500px; }
+    .karta iframe{width: 100%; height: 100%;}
+
+/* Kontakti */    
+
+footer{height: 200px; background-color: rgb(110, 0, 0); font-size: 32px; display: flex; 
+    justify-content: space-evenly; align-items: center; background-color: rgb(110, 0, 0);}
+    footer div{border: 0px;}
+
+.phone{width: 25%; height: 70%; display: flex; align-items: center; color: #ffffff;}
+
+.soc{width: 40%; height: 75%; display: flex; align-items: center; justify-content: space-around;}
+    .soc div{width: 20%; height: 100%;}
+    .soc img{width: 100%; height: 100%; border-radius: 100%;}
+
+.vverh{width: 5%; height: 60%;}
+    .vverh img{width: 100%; height: 100%;}
+
